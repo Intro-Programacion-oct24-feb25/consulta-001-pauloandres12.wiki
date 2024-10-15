@@ -8,7 +8,7 @@ Con la virtualización, puede tener varias máquinas virtuales totalmente indepe
 
 ## Herramientas de Virtualización: 
 
-* ### Docker: 
+* ## Docker: 
 
 Docker es una tecnología para la virtualización de aplicaciones de software basada en contenedores. La funcionalidad principal de Docker es la virtualización de aplicaciones en contenedores. Esto contrasta con la virtualización con máquinas virtuales (VM). Con Docker, el código de la aplicación, incluidas todas las dependencias, se empaqueta en una “imagen”. El software Docker ejecuta la aplicación empaquetada en un contenedor Docker. Las imágenes pueden moverse entre sistemas y ejecutarse en cualquier sistema que ejecute Docker. 
 
@@ -19,6 +19,15 @@ La base del software Docker es el “Docker Engine”. Se utiliza principalmente
 Cuando utilizas máquinas virtuales, sueles utilizar sistemas formados por varios componentes de software. En cambio, la virtualización de contenedores con Docker favorece los conjuntos de microservicios mal acoplados. Estos son adecuados para soluciones distribuidas en la nube que ofrecen un alto grado de modularidad y alta disponibilidad. 
 
 * ### Ventajas de Docker: 
+1. No contiene su propio sistema operativo y hardware simulado
+2. Comparte un núcleo de sistema operativo con otros contenedores alojados en el mismo sistema
+3. Es ligero y compacto en términos de uso de recursos en comparación con una aplicación basada en una máquina virtual
+4. Se inicia más rápido que una máquina virtual
+5. Puede ejecutarse en varias instancias de la misma imagen en paralelo
+6. Puede utilizarse junto con otros servicios basados en contenedores mediante la orquestación
+7. Es ideal para el desarrollo en local
+
+
 
 
 Bibliografia: 
