@@ -6,6 +6,10 @@ Gracias a la virtualización podemos contar con herramientas adicionales, que so
 
 Con la virtualización, puede tener varias máquinas virtuales totalmente independientes en un servidor físico. O viceversa, más de un sistema operativo trabajando simultáneamente en una computadora; esto se refiere a la “virtualización de contenedores”. Cada sistema operativo opera dentro de su propio conjunto de recursos, tomados del grupo común de un dispositivo.
 
+## Herramientas de Virtualización: 
+
+### * Docker: 
+
 
 Bibliografia: 
 * https://www.arsys.es/blog/entornos-desarrollo-virtualizacion
