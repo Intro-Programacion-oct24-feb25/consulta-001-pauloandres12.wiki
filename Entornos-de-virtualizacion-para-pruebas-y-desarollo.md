@@ -8,7 +8,7 @@ Con la virtualización, puede tener varias máquinas virtuales totalmente indepe
 
 ## Herramientas de Virtualización: 
 
-### * Docker: 
+* ### Docker: 
 
 
 Bibliografia: 
