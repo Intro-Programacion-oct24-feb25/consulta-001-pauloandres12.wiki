@@ -28,8 +28,9 @@ Cuando utilizas máquinas virtuales, sueles utilizar sistemas formados por vario
 7. Es ideal para el desarrollo en local
 
 
+# 
 ![image](https://github.com/user-attachments/assets/62e79575-9280-4e38-b982-7bff495c0ade)
-
+# 
 
 
 Bibliografia: 
