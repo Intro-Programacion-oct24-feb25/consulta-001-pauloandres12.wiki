@@ -1,4 +1,4 @@
-# ¿Què son los entornos de virtualizacion para pruebas y desarrollo? 
+# ¿Qué son los entornos de virtualizacion para pruebas y desarrollo? 
 
 Los **entornos de virtualización para pruebas y desarrollo** son entornos virtuales que permiten a los desarrolladores crear, probar y depurar aplicaciones sin necesidad de usar hardware físico adicional. La virtualización consiste en crear una versión virtual de algo, como un servidor, sistema operativo o dispositivo de almacenamiento, permitiendo a los usuarios ejecutar múltiples sistemas operativos y aplicaciones en un solo equipo físico.
 Gracias a la virtualización podemos contar con herramientas adicionales, que solamente suelen estar disponibles en servidores.
