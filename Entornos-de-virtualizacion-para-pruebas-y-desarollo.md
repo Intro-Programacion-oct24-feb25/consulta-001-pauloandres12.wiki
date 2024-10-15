@@ -12,7 +12,7 @@ Con la virtualización, se puede tener varias máquinas virtuales totalmente ind
 
 Docker es una tecnología para la virtualización de aplicaciones de software basada en contenedores. La funcionalidad principal de Docker es la virtualización de aplicaciones en contenedores. Esto contrasta con la virtualización con máquinas virtuales (VM). Con Docker, el código de la aplicación, incluidas todas las dependencias, se empaqueta en una “imagen”. El software Docker ejecuta la aplicación empaquetada en un contenedor Docker. Las imágenes pueden moverse entre sistemas y ejecutarse en cualquier sistema que ejecute Docker. 
 
-La base del software Docker es el “Docker Engine”. Se utiliza principalmente para gestionar y controlar los contenedores y sus imágenes subyacentes y consta de dos componentes: 
+La base del software Docker es el “Docker Engine”. Se utiliza principalmente para gestionar y controlar los contenedores y sus imágenes subyacentes;  consta de dos componentes: 
 1. Docker Daemon
 2. Cliente Docker
 
