@@ -4,7 +4,7 @@ Los **entornos de virtualización para pruebas y desarrollo** son entornos virtu
 
 Gracias a la virtualización podemos contar con herramientas adicionales, que solamente suelen estar disponibles en servidores.
 
-Con la virtualización, puede tener varias máquinas virtuales totalmente independientes en un servidor físico. O viceversa, más de un sistema operativo trabajando simultáneamente en una computadora; esto se refiere a la “virtualización de contenedores”. Cada sistema operativo opera dentro de su propio conjunto de recursos, tomados del grupo común de un dispositivo.
+Con la virtualización, se puede tener varias máquinas virtuales totalmente independientes en un servidor físico. O viceversa, más de un sistema operativo trabajando simultáneamente en una computadora; esto se refiere a la “virtualización de contenedores”. Cada sistema operativo opera dentro de su propio conjunto de recursos, tomados del grupo común de un dispositivo.
 
 ## Herramientas de Virtualización: 
 
